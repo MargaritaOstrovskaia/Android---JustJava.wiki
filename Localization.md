@@ -13,10 +13,10 @@ English strings (default locale), `/values/strings.xml`:
 </resources>
 ```
 <br>Open editor:</br>
-<br><img src="https://github.com/MargaritaOstrovskaia/Android---JustJava/blob/master/screenshots/string.png" height="50%" width="50%"></br>
+<br><img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---JustJava/blob/master/screenshots/string.png" height="50%" width="50%"></br>
 
 <br>Choose language and add translation:</br>
-<br><img src="https://github.com/MargaritaOstrovskaia/Android---JustJava/blob/master/screenshots/editor.png" height="50%" width="50%"></br>
+<br><img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---JustJava/blob/master/screenshots/editor.png" height="50%" width="50%"></br>
 
 ### Use the resources in your app
 ```java
