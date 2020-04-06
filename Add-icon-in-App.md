@@ -4,7 +4,7 @@ Application icon in Android includes the following,
  - **Notification Icon:** represents your app notification when a user is outside your app
 
 Here is a list of icon/image sizes that you need to create for different screen densities, for each image that you use in your application. 
-<img src="https://github.com/MargaritaOstrovskaia/Android---JustJava/blob/master/screenshots/icon_density.png" height="30%" width="30%">
+<br><img src="https://github.com/MargaritaOstrovskaia/Android---JustJava/blob/master/screenshots/icon_density.png" height="30%" width="30%"></br>
 
 Run Image Asset Studio
 1. In the Project Window, select the project hierarchy.
