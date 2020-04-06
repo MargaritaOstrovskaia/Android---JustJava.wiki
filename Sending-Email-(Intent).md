@@ -30,3 +30,5 @@ emailIntent.setType("text/plain");
         if (intent.resolveActivity(getPackageManager()) != null)
             startActivity(intent);
 ```
+
+[Moore about Common Intents](https://developer.android.com/guide/components/intents-common)
